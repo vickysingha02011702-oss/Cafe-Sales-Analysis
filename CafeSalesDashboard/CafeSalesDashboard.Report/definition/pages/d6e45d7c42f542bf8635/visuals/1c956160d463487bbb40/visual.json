@@ -1,0 +1,81 @@
+{
+    "name":  "1c956160d463487bbb40",
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+    "visual":  {
+                   "visualType":  "cardVisual",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Data":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Measure":  {
+                                                                                                                       "Expression":  {
+                                                                                                                                          "SourceRef":  {
+                                                                                                                                                            "Entity":  "Cafe Sales"
+                                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                       "Property":  "Average Units per Transaction"
+                                                                                                                   }
+                                                                                                   },
+                                                                                         "queryRef":  "Cafe Sales.Average Units per Transaction",
+                                                                                         "nativeQueryRef":  "Average Units per Transaction"
+                                                                                     }
+                                                                                 ]
+                                                             }
+                                                }
+                             },
+                   "objects":  {
+                                   "labels":  [
+                                                  {
+                                                      "properties":  {
+                                                                         "fontSize":  {
+                                                                                          "expr":  {
+                                                                                                       "Literal":  {
+                                                                                                                       "Value":  "26D"
+                                                                                                                   }
+                                                                                                   }
+                                                                                      },
+                                                                         "labelDisplayUnits":  {
+                                                                                                   "expr":  {
+                                                                                                                "Literal":  {
+                                                                                                                                "Value":  "0D"
+                                                                                                                            }
+                                                                                                            }
+                                                                                               }
+                                                                     }
+                                                  }
+                                              ]
+                               },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Average Units per Transaction\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              }
+               },
+    "position":  {
+                     "x":  330,
+                     "y":  90,
+                     "z":  5,
+                     "height":  105,
+                     "width":  290,
+                     "tabOrder":  5
+                 }
+}

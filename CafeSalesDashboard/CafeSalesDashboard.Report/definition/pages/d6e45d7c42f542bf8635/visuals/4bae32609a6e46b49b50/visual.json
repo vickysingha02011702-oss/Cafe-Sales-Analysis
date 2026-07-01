@@ -1,0 +1,81 @@
+{
+    "name":  "4bae32609a6e46b49b50",
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+    "visual":  {
+                   "visualType":  "cardVisual",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Data":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Measure":  {
+                                                                                                                       "Expression":  {
+                                                                                                                                          "SourceRef":  {
+                                                                                                                                                            "Entity":  "Cafe Sales"
+                                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                       "Property":  "Unknown Location Percent"
+                                                                                                                   }
+                                                                                                   },
+                                                                                         "queryRef":  "Cafe Sales.Unknown Location Percent",
+                                                                                         "nativeQueryRef":  "Unknown Location Percent"
+                                                                                     }
+                                                                                 ]
+                                                             }
+                                                }
+                             },
+                   "objects":  {
+                                   "labels":  [
+                                                  {
+                                                      "properties":  {
+                                                                         "fontSize":  {
+                                                                                          "expr":  {
+                                                                                                       "Literal":  {
+                                                                                                                       "Value":  "26D"
+                                                                                                                   }
+                                                                                                   }
+                                                                                      },
+                                                                         "labelDisplayUnits":  {
+                                                                                                   "expr":  {
+                                                                                                                "Literal":  {
+                                                                                                                                "Value":  "0D"
+                                                                                                                            }
+                                                                                                            }
+                                                                                               }
+                                                                     }
+                                                  }
+                                              ]
+                               },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Unknown Location Share\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              }
+               },
+    "position":  {
+                     "x":  950,
+                     "y":  90,
+                     "z":  7,
+                     "height":  105,
+                     "width":  310,
+                     "tabOrder":  7
+                 }
+}

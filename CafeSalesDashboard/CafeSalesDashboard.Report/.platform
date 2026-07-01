@@ -1,0 +1,11 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+    "metadata":  {
+                     "displayName":  "Cafe Sales Dashboard",
+                     "type":  "Report"
+                 },
+    "config":  {
+                   "version":  "2.0",
+                   "logicalId":  "6aae139d-8bd7-46c8-b0bc-b5c7995a8f07"
+               }
+}

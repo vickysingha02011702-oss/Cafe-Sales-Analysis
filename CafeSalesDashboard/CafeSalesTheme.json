@@ -1,0 +1,16 @@
+{
+    "name":  "Cafe Sales Clean",
+    "dataColors":  [
+                       "#197278",
+                       "#D1495B",
+                       "#EDAe49",
+                       "#2E4057",
+                       "#4F772D",
+                       "#6D597A",
+                       "#2A9D8F",
+                       "#E76F51"
+                   ],
+    "background":  "#F7F8FA",
+    "foreground":  "#1F2933",
+    "tableAccent":  "#197278"
+}

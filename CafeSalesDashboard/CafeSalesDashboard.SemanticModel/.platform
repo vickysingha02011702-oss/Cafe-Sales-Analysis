@@ -1,0 +1,11 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+    "metadata":  {
+                     "displayName":  "Cafe Sales Dashboard",
+                     "type":  "SemanticModel"
+                 },
+    "config":  {
+                   "version":  "2.0",
+                   "logicalId":  "df45bb57-8fba-4485-843c-9576368fdf19"
+               }
+}
